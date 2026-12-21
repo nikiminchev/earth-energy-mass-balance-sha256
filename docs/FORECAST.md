@@ -65,3 +65,7 @@ The example has fabricated values and dates solely to exercise the scorer: near-
 ## Current limitations and completion criteria
 
 No real benchmark forecasts or final EOP have been ingested, no coupled operational forecast has been issued, no empirical forecast improvement or detection of the direct mass-equivalent effect has been established. The next milestone is a versioned, time-aligned IERS/GFZ paired historical dataset and persistence/operational benchmark. Record failed retrievals and exclusions. Subsequent milestones are dynamics implementation, blind verification, uncertainty, public independent review and prospective evaluation. SHA-256 integrity demonstrates byte consistency, not scientific merit.
+
+## Subsequent milestone (v0.4.0)
+
+The [IERS pilot](IERS_PILOT.md) ingested genuine archived predictions and final observations for a paired persistence comparison. The v0.3.0 status above is historical. The pilot has not measured a source-resolved EEMB candidate.

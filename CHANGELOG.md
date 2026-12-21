@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 — 2026-12-21
+- Executed empirical pilot using 13 genuine archived 2025 IERS Bulletins A and final Bulletin B reference values; published 195 matched pairs, 15 grouped scores, source snapshot SHA-256 and parser.
+- Added three tests and bilingual pilot summary. Existing IERS operational forecasts beat persistence in all pilot groups; no EEMB empirical forecast or accuracy claim.
+
 ## 0.3.0 — 2026-12-21
 - Added forecast research protocol, physical development architecture, 1-day to conditional millennial horizons, baseline/ablation comparison and leakage-aware validation design.
 - Added idealized axial momentum sensitivity helper, paired forecast scorer, fabricated example, and seven regression tests. No real forecast datasets ingested or empirical skill claimed.

@@ -1,0 +1,16 @@
+filename,provider_url,retrieved_utc_date,bytes,sha256
+bulletina-xxxviii-001.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-001.txt,2026-12-21,40088,a9e9326c4d20d8524ab3a385529d250272d2332e141d740beb7953cd07891d81
+bulletina-xxxviii-005.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-005.txt,2026-12-21,37099,1f8143aae17b77da49b1fe0313d549e84fb286c0e2ff0682756b6bcc7cdfa378
+bulletina-xxxviii-009.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-009.txt,2026-12-21,34669,645b1eb182b262645d50462c657845d39f954cab459f5d770cc3b2fe6e48fafc
+bulletina-xxxviii-013.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-013.txt,2026-12-21,35074,c45846f79d1f8bbbecce6bc55a5372d2dfbc5e74b2334ec1e8043d7656f879a3
+bulletina-xxxviii-017.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-017.txt,2026-12-21,34669,8eca09ef9242a206866a59fd2def4b8adc96060c467d17a536cbf98c4df331e8
+bulletina-xxxviii-021.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-021.txt,2026-12-21,34669,3e3cafb9d703835f30e9973b6dce3e7822820963a54df9572e05da68345b275b
+bulletina-xxxviii-025.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-025.txt,2026-12-21,33160,560ffa9b1e5334e580abd82bb343fe30985e221452decadab72903394c5f4967
+bulletina-xxxviii-029.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-029.txt,2026-12-21,34669,a88f385a8491af5e738ed85a986c057c5df96711202286d5bc0dd990efefd029
+bulletina-xxxviii-033.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-033.txt,2026-12-21,33080,60406577f419533e0b8d105a795e31ec00182f0d68320276eef376138deea62d
+bulletina-xxxviii-037.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-037.txt,2026-12-21,34669,d908d8a356d5ec39c9c8da793e1610429432f80167abb399cce4b8691b61f2dd
+bulletina-xxxviii-041.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-041.txt,2026-12-21,35074,d8e85166c3b2d25bdb7fe3beb7b4f9b41d8f0360260c6ecb40f35c4684c25f46
+bulletina-xxxviii-045.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-045.txt,2026-12-21,41677,600947e435fcb06fc83c7bd415c2a4eae3b93b4ca3abde22e04ed219d738b9ca
+bulletina-xxxviii-049.txt,https://datacenter.iers.org/data/6/bulletina-xxxviii-049.txt,2026-12-21,42823,a65aa70ee53ed49aa01577098553b4e55db5b8fae27ca6b3590729f62a75c755
+finals2000A.all,https://maia.usno.navy.mil/ser7/finals2000A.all,2026-12-21,3784440,d5d82c50f00c07768116e124da0863c663d2eaaad82661a6950be1f19396d92c
+readme.finals2000A,https://maia.usno.navy.mil/ser7/readme.finals2000A,2026-12-21,1830,3efb2c610012360391aed5c057489ff74539b78494a66b7f9b342d1843db9254
