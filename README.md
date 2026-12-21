@@ -2,7 +2,7 @@
 
 **Research question:** How do natural and human-managed energy sources, conversion, storage and exchanges with space affect Earth's mass–energy balance over time?
 
-**Version:** 0.4.0 — global and spatial models, forecast research protocol and historical IERS benchmark pilot, 2026-12-21. Not peer-reviewed; not a claim that Earth's total mass is increasing.
+**Version:** 0.5.0 — global and spatial models, forecast research and skeptical EAM pilot, 2026-12-21. Not peer-reviewed; not a claim that Earth's total mass is increasing.
 
 ## Starting hypothesis
 
@@ -23,6 +23,7 @@ The mass of a charged, closed battery exceeds the same battery in a comparable d
 
 - [Research protocol and equations](docs/RESEARCH.md)
 - [Spatial and temporal mass–energy changes](docs/SPATIAL.md) — gravity, mass redistribution, rotation and polar motion
+- [Exploratory EAM pilot and skeptical review](docs/EAM_PILOT.md) — negative result; historic byte vintages unverified
 - [Historical IERS benchmark pilot](docs/IERS_PILOT.md) — real 2025 operational forecasts vs persistence, not EEMB forecast skill
 - [Forecasting Earth dynamics](docs/FORECAST.md) — benchmarks, hindcasts, uncertainty and paired evaluation (no empirical forecast skill established)
 - [Bulgarian overview](docs/README.bg.md)

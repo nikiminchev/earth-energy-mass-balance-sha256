@@ -69,3 +69,7 @@ No real benchmark forecasts or final EOP have been ingested, no coupled operatio
 ## Subsequent milestone (v0.4.0)
 
 The [IERS pilot](IERS_PILOT.md) ingested genuine archived predictions and final observations for a paired persistence comparison. The v0.3.0 status above is historical. The pilot has not measured a source-resolved EEMB candidate.
+
+## Subsequent milestone (v0.5.0)
+
+See [exploratory EAM pilot and skeptical review](EAM_PILOT.md). The simple axial proxy underperforms linear and IERS-A; header-cutoff tests do not establish immutable historical vintages. No source-resolved EEMB predictive skill has been measured.

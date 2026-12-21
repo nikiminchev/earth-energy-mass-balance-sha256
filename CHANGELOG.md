@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 — 2026-12-21
+- Acquired 52 archived GFZ EAM files; excluded two origins by header cutoff; 33 matched exploratory UT1 comparisons.
+- Published negative result against linear and IERS operational forecasts, source snapshot/index hashes, nine-check computational audit, and skeptical leave-one-origin-out sensitivity. All AAM files have later archive modification metadata; immutable historical vintages not established. No EEMB predictive-skill claim.
+- Added three regression tests, bilingual documentation and SHA-256 manifest.
+
 ## 0.4.0 — 2026-12-21
 - Executed empirical pilot using 13 genuine archived 2025 IERS Bulletins A and final Bulletin B reference values; published 195 matched pairs, 15 grouped scores, source snapshot SHA-256 and parser.
 - Added three tests and bilingual pilot summary. Existing IERS operational forecasts beat persistence in all pilot groups; no EEMB empirical forecast or accuracy claim.
