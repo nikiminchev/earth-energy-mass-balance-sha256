@@ -16,3 +16,4 @@ jobs:
       - run: python3 scripts/integrity.py verify
       - run: python3 -m unittest discover -s tests -v
       - run: python3 -m src.balance data/scenarios.csv
+      - run: python3 -m src.spatial

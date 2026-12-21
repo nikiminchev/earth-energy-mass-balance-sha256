@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 — 2026-12-21
+- Added spatial and temporal research direction, signed cell model, full linear inertia tensor, barycentre and axial day-length sensitivity.
+- Distinguished direct energy-equivalent perturbations from indirect ordinary material redistribution; added source-family coverage, measurement roadmap and seven regression tests.
+- Added bilingual summary, example outputs, references and updated SHA-256 manifest. No observations fitted.
+
 ## 0.1.0 — 2026-12-21
 - Initial research proposal; three boundaries and separate climatic and whole-Earth ledgers.
 - Extensible source, technology and energy-carrier register.

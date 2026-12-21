@@ -1,0 +1,6 @@
+case,net_kg,centre_shift_m,delta_Izz_kg_m2,delta_day_s
+1 PJ retained at equator,1.11265006e-02,1.18738585e-20,4.51620663e+11,4.86926948e-22
+1 PJ retained at pole,1.11265006e-02,1.18738585e-20,0.00000000e+00,0.00000000e+00
+1 PJ split across opposite equatorial sites,1.11265006e-02,7.27064138e-37,4.51620663e+11,4.86926948e-22
+1 PJ energy transferred pole to equator,0.00000000e+00,1.67921717e-20,4.51620663e+11,4.86926948e-22
+1 Gt material transferred pole to equator,0.00000000e+00,1.50920513e-06,4.05896410e+25,4.37628116e-08

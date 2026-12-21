@@ -2,7 +2,7 @@
 
 **Research question:** How do natural and human-managed energy sources, conversion, storage and exchanges with space affect Earth's mass–energy balance over time?
 
-**Version:** 0.1.0 — research proposal and reproducible first-order model, 2026-12-21. Not peer-reviewed; not a claim that Earth's total mass is increasing.
+**Version:** 0.2.0 — research proposal and reproducible global and spatial first-order models, 2026-12-21. Not peer-reviewed; not a claim that Earth's total mass is increasing.
 
 ## Starting hypothesis
 
@@ -22,6 +22,7 @@ The mass of a charged, closed battery exceeds the same battery in a comparable d
 ## Contents
 
 - [Research protocol and equations](docs/RESEARCH.md)
+- [Spatial and temporal mass–energy changes](docs/SPATIAL.md) — gravity, mass redistribution, rotation and polar motion
 - [Bulgarian overview](docs/README.bg.md)
 - [Energy-source register (CSV)](data/energy_sources.csv) — primary physical origins, technologies, secondary carriers and speculative cases, including non-commercial pathways
 - [Sources and evidence](docs/SOURCES.md)
@@ -38,13 +39,14 @@ Python 3.10+; no third-party dependencies and no network access required.
 python3 scripts/integrity.py verify
 python3 -m unittest discover -s tests -v
 python3 -m src.balance data/scenarios.csv
+python3 -m src.spatial
 ```
 
 The example scenarios contain explicit assumptions and are not forecasts. SHA-256 covers all distributed source and data files except the manifest itself; the check fails on additions, deletions, edits or unsafe paths. The GitHub Actions workflow runs the integrity check and automated tests on pushes and pull requests.
 
 ## Git object format and provenance
 
-This is the native SHA-256 Git edition of the project. Its predecessor, [the original SHA-1 Git repository](https://github.com/nikiminchev/earth-energy-mass-balance/tree/f0520681aad8d23958bec427b7bb1962ac3e1d16), remains available with its original commit history and checks. Git hashes cannot be converted in place on GitHub; this edition publishes a new history while preserving the original repository and explicitly recording the source commit. The research model, evidence and scenario data are unchanged. Only the repository links, provenance, setup and CI have been updated.
+This is the native SHA-256 Git edition of the project. Its predecessor, [the original SHA-1 Git repository](https://github.com/nikiminchev/earth-energy-mass-balance/tree/f0520681aad8d23958bec427b7bb1962ac3e1d16), remains available with its original commit history and checks. Git hashes cannot be converted in place on GitHub; this edition publishes a new history while preserving the original repository and explicitly recording the source commit. The initial migration preserved the v0.1.0 research model, evidence and scenario data. Subsequent research changes are recorded in the changelog.
 
 ```bash
 git rev-parse --show-object-format
