@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 — 2026-12-21
+- Added forecast research protocol, physical development architecture, 1-day to conditional millennial horizons, baseline/ablation comparison and leakage-aware validation design.
+- Added idealized axial momentum sensitivity helper, paired forecast scorer, fabricated example, and seven regression tests. No real forecast datasets ingested or empirical skill claimed.
+- Updated bilingual overview, CI and SHA-256 manifest.
+
 ## 0.2.0 — 2026-12-21
 - Added spatial and temporal research direction, signed cell model, full linear inertia tensor, barycentre and axial day-length sensitivity.
 - Distinguished direct energy-equivalent perturbations from indirect ordinary material redistribution; added source-family coverage, measurement roadmap and seven regression tests.

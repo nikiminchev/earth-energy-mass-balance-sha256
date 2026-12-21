@@ -1,0 +1,4 @@
+quantity,unit,horizon_days,n,baseline_mae,candidate_mae,baseline_rmse,candidate_rmse,baseline_bias,candidate_bias,mae_skill
+LOD,s,1,2,0.0002,0.0001,0.0002,0.0001,-0.0002,-0.0001,0.5
+LOD,s,7,2,0.00025,0.00035,0.000291547595,0.000380788655,-0.00025,0.00035,-0.4
+XP,arcsec,1,1,0.002,0.001,0.002,0.001,-0.002,-0.001,0.5

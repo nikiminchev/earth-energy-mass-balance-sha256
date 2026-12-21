@@ -2,7 +2,7 @@
 
 **Research question:** How do natural and human-managed energy sources, conversion, storage and exchanges with space affect Earth's mass–energy balance over time?
 
-**Version:** 0.2.0 — research proposal and reproducible global and spatial first-order models, 2026-12-21. Not peer-reviewed; not a claim that Earth's total mass is increasing.
+**Version:** 0.3.0 — global and spatial first-order models and forecast evaluation research protocol, 2026-12-21. Not peer-reviewed; not a claim that Earth's total mass is increasing.
 
 ## Starting hypothesis
 
@@ -23,6 +23,7 @@ The mass of a charged, closed battery exceeds the same battery in a comparable d
 
 - [Research protocol and equations](docs/RESEARCH.md)
 - [Spatial and temporal mass–energy changes](docs/SPATIAL.md) — gravity, mass redistribution, rotation and polar motion
+- [Forecasting Earth dynamics](docs/FORECAST.md) — benchmarks, hindcasts, uncertainty and paired evaluation (no empirical forecast skill established)
 - [Bulgarian overview](docs/README.bg.md)
 - [Energy-source register (CSV)](data/energy_sources.csv) — primary physical origins, technologies, secondary carriers and speculative cases, including non-commercial pathways
 - [Sources and evidence](docs/SOURCES.md)
@@ -40,6 +41,7 @@ python3 scripts/integrity.py verify
 python3 -m unittest discover -s tests -v
 python3 -m src.balance data/scenarios.csv
 python3 -m src.spatial
+python3 -m src.forecast data/forecast_synthetic.csv
 ```
 
 The example scenarios contain explicit assumptions and are not forecasts. SHA-256 covers all distributed source and data files except the manifest itself; the check fails on additions, deletions, edits or unsafe paths. The GitHub Actions workflow runs the integrity check and automated tests on pushes and pull requests.
