@@ -1,0 +1,17 @@
+id,kind,scope,evidence_type,years,flux_w_m2,power_w,energy_j,site_area_m2,irradiance_w_m2,baseline_albedo,new_albedo,escape_factor,heat_capacity_j_m2_k,restoring_w_m2_k,em_in_w,em_out_w,material_in_kg_s,material_out_kg_s,material_excess_net_w,other_radiation_net_w,external_work_net_w,assumptions_or_source
+IPCC_low,inventory_flux,C,historical_assessment,1,0.52,,,,,,,,,,,,,,,,,"IPCC AR6 S04 2006-2018 energy inventory flux; annualized, not whole-Earth net mass"
+IPCC_central,inventory_flux,C,historical_assessment,1,0.79,,,,,,,,,,,,,,,,,"IPCC AR6 S04 2006-2018 energy inventory flux; annualized, not whole-Earth net mass"
+IPCC_high,inventory_flux,C,historical_assessment,1,1.06,,,,,,,,,,,,,,,,,"IPCC AR6 S04 2006-2018 energy inventory flux; annualized, not whole-Earth net mass"
+reference_1Wm2,inventory_flux,unspecified retained inventory,illustrative,1,1,,,,,,,,,,,,,,,,,Net retention for one Julian year
+reference_1TW,retained_power,unspecified retained inventory,illustrative,1,,1000000000000.0,,,,,,,,,,,,,,,,Constant net retained power not electricity production
+battery_100kWh,stored_energy,closed battery,illustrative,,,,360000000.0,,,,,,,,,,,,,,,Stored increase of 100 kWh = 3.6e8 J
+geothermal_transfer,retained_power,flow equivalent only,historical_scale,1,,47000000000000.0,,,,,,,,,,,,,,,,S10 47 TW is a surface heat transfer; not net planetary mass change
+PV_darkens,albedo_upper_assumption,C or E conditional energy-equivalent difference,illustrative,1,,,,100000000000.0,200,0.25,0.15,0.6,,,,,,,,,,Fixed atmosphere and no feedback; all direct forcing retained; not a deployment estimate
+PV_brightens,albedo_upper_assumption,C or E conditional energy-equivalent difference,illustrative,1,,,,100000000000.0,200,0.15,0.25,0.6,,,,,,,,,,Fixed atmosphere and no feedback; all direct forcing retained; not a deployment estimate
+feedback_1y,one_box,C perturbation,illustrative,1,1,,,,,,,,100000000.0,1.2,,,,,,,,Arbitrary pedagogical coefficients; not a calibrated forecast
+feedback_100y,one_box,C perturbation,illustrative,100,1,,,,,,,,100000000.0,1.2,,,,,,,,Arbitrary pedagogical coefficients; not a calibrated forecast
+no_feedback_100y,one_box,C perturbation,illustrative,100,1,,,,,,,,100000000.0,0,,,,,,,,Arbitrary pedagogical coefficients; not a calibrated forecast
+closed_internal_conversion,boundary,E,illustrative,1,,,,,,,,,,,0,0,0,0,0,0,0,Synthetic isolated case; other channels set to zero solely for test
+positive_radiative_residual,boundary,E,illustrative,1,,,,,,,,,,,1.74e+17,1.735e+17,0,0,0,0,0,Synthetic isolated case; other channels set to zero solely for test
+material_out_only,boundary,E,illustrative,1,,,,,,,,,,,0,0,0,3,0,0,0,Synthetic isolated case; other channels set to zero solely for test
+tidal_export_only,boundary,E,illustrative,1,,,,,,,,,,,0,0,0,0,0,0,-1000000000000.0,Synthetic isolated case; other channels set to zero solely for test

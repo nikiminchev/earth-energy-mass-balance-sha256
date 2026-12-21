@@ -1,0 +1,17 @@
+id,kind,scope,evidence_type,mass_equivalent_kg,mass_equivalent_tonnes
+IPCC_low,inventory_flux,C,historical_assessment,93130.29509,93.13029509
+IPCC_central,inventory_flux,C,historical_assessment,141486.4098,141.4864098
+IPCC_high,inventory_flux,C,historical_assessment,189842.5246,189.8425246
+reference_1Wm2,inventory_flux,unspecified retained inventory,illustrative,179096.7213,179.0967213
+reference_1TW,retained_power,unspecified retained inventory,illustrative,351.1256541,0.3511256541
+battery_100kWh,stored_energy,closed battery,illustrative,4.005540202e-09,4.005540202e-12
+geothermal_transfer,retained_power,flow equivalent only,historical_scale,16502.90574,16.50290574
+PV_darkens,albedo_upper_assumption,C or E conditional energy-equivalent difference,illustrative,421.3507849,0.4213507849
+PV_brightens,albedo_upper_assumption,C or E conditional energy-equivalent difference,illustrative,-421.3507849,-0.4213507849
+feedback_1y,one_box,C perturbation,illustrative,149089.7645,149.0897645
+feedback_100y,one_box,C perturbation,illustrative,472936.0527,472.9360527
+no_feedback_100y,one_box,C perturbation,illustrative,17909672.13,17909.67213
+closed_internal_conversion,boundary,E,illustrative,0,0
+positive_radiative_residual,boundary,E,illustrative,175562.827,175.562827
+material_out_only,boundary,E,illustrative,-94672800,-94672.8
+tidal_export_only,boundary,E,illustrative,-351.1256541,-0.3511256541

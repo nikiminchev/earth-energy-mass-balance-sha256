@@ -1,0 +1,24 @@
+name: Research finding or objection
+description: Submit evidence, a hypothesis, or a falsifying case
+title: "[Research] "
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Finding or objection
+      description: Distinguish observation, hypothesis, or proposed correction.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and reproducibility
+      description: Include boundary, source version, units, uncertainty, epoch, and reproduction.
+    validations:
+      required: true
+  - type: textarea
+    id: falsification
+    attributes:
+      label: What could falsify the finding?
+    validations:
+      required: true

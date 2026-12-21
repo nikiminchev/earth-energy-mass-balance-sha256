@@ -1,0 +1,63 @@
+id,category,source_or_technology,physical_origin,boundary_E_role,main_indirect_effect_or_limit,status
+S01,external,Sunlight and stellar electromagnetic radiation,External stellar nuclear fusion,Radiation inflow and reflection,Albedo and infrared response,established
+S02,external,Solar wind and energetic particles,Solar plasma and fields,Matter and nonrest energy exchange,Magnetospheric diversion and escape,observed
+S03,external,Cosmic rays and interstellar radiation,Astrophysical sources,Net particle and radiative crossing,Atmospheric ionization and through-going particles,observed
+S04,external,Neutrinos and other weakly interacting particles,Sun and astrophysical or terrestrial reactions,Net crossing only,Most incident particles traverse with little interaction,observed
+S05,external,Meteoroids micrometeoroids and cosmic dust,Extraterrestrial matter,Rest mass and excess energy flows,Ablation deposition and possible escape,observed
+S06,external,External gravity and tides,Earth Moon Sun mechanical exchange,External work or orbital export,Tidal dissipation and rotation,observed
+S07,external,Gravitational waves,Astrophysical gravitational systems,External work or absorbed energy,Extremely weak coupling; no established generation,observed physical phenomenon
+R01,solar,Photovoltaics terrestrial rooftops or land,Current sunlight,Internal conversion of already absorbed radiation,Site albedo manufacturing and avoided emissions,commercial
+R02,solar,Floating photovoltaics,Current sunlight,Internal conversion,Water albedo evaporation and ecosystems,commercial
+R03,solar,Concentrating solar power and solar furnaces,Current sunlight,Internal conversion,Mirror geometry heat storage and albedo,commercial
+R04,solar,Solar water and space heating and passive solar,Current sunlight,Internal conversion or heat transfer,Surface changes and avoided energy,commercial
+R05,solar,Solar-driven thermochemical and photoelectrochemical fuels,Current sunlight,Internal conversion and storage,Materials and end-use release,experimental and niche
+R06,solar,Space-based solar beaming,Sunlight captured outside E,External radiative inflow if delivered to E,Beam reflection safety and displaced sources,experimental or proposed
+R07,solar,Wind onshore and offshore including airborne wind,Solar-driven atmospheric circulation,Internal mechanical conversion,Drag land use turbulent mixing and avoided emissions,commercial and experimental
+R08,solar,Hydropower dam run-of-river microhydro,Solar-driven hydrological cycle and gravity,Internal conversion of potential energy,Reservoir methane albedo terrestrial water storage,commercial
+R09,solar,Wave power,Mostly wind-driven ocean waves,Internal mechanical conversion,Wave dissipation and ecology,demonstration and niche
+R10,mixed,Ocean and river current power,Solar gradients and tides,Internal conversion with possible tidal work across E,Hydrodynamic alteration,demonstration and niche
+R11,tidal,Tidal range and tidal stream,Earth Moon Sun gravity and spin,Internal heat and changing external orbital exchange,Tidal dissipation and ecology,commercial and demonstration
+R12,solar,Ocean thermal energy conversion,Mostly solar temperature gradient,Internal thermal conversion,Ocean mixing and heat transport,demonstration and niche
+R13,solar,Salinity gradient osmotic power,Hydrological cycle and chemical potential,Internal conversion,Brackish water and pumping,experimental and demonstration
+R14,mixed,Evaporation humidity rain and ambient motion harvesters,Solar hydrological and mechanical gradients,Internal conversion,Small production and altered local fluxes,experimental and niche
+R15,solar,Biomass wood crops algae plant residues,Recent photosynthetic chemical storage,Internal chemical conversion,Carbon lifecycle land and aerosol forcing,commercial
+R16,solar,Biogas anaerobic digestion landfill gas,Mostly biological chemical reservoirs,Internal conversion,Leakage methane capture and emissions,commercial
+R17,mixed,Bioethanol biodiesel renewable diesel and other biofuels,Biomass plus production inputs,Secondary chemical pathways,Land water processing energy and emissions,commercial
+R18,mixed,Food and metabolic human or animal power,Biochemical storage and external food supply within E,Internal chemical and mechanical conversion,Heat and food system lifecycle,established
+R19,mixed,Waste incineration and waste-derived fuels,Biogenic and fossil material chemical energy,Internal conversion,Emissions and waste management counterfactual,commercial
+R20,mixed,Microbial fuel cells and biological electricity,Chemical gradients and substrates,Internal conversion,Net substrate demand and low power,experimental and niche
+F01,fossil,Coal lignite peat and other solid fossil stores,Ancient biological chemical storage,Internal chemical conversion,GHG aerosols mining and heat,commercial
+F02,fossil,Oil crude petroleum refined fuels tar sands and oil shale,Ancient chemical stores and processing,Internal conversion,GHG leakage land water aerosols,commercial
+F03,fossil,Natural gas including shale gas and associated gas,Stored chemical energy,Internal conversion,CO2 and methane leakage,commercial
+F04,fossil,Methane hydrates,Geological chemical reservoir,Internal conversion,Leakage and uncertain economic extraction,research and proposed
+C01,chemical,Geological natural hydrogen,Geochemical processes and stored hydrogen,Internal chemical conversion,Origin replenishment and leakage uncertainty,emerging
+C02,chemical,Naturally occurring redox gradients or inorganic fuels,Geochemical chemical potential,Internal conversion,Depletion replenishment and ecology,observed and niche
+G01,geothermal,Hydrothermal geothermal heat and power,Earth radiogenic heat and primordial cooling,Transfer from interior into climate reservoirs,Heat redistribution and fluid emissions,commercial
+G02,geothermal,Enhanced geothermal systems hot dry rock and closed-loop,Earth thermal reservoir,Internal heat transfer,Reservoir depletion induced seismicity,commercial and experimental
+G03,mixed,Ground-source and air-source heat pumps,Ambient heat plus external drive within E,Transfer plus drive; not primary generation,Heat displacement and counterfactual electricity,commercial
+N01,nuclear,Fission including uranium and thorium fuel cycles,Terrestrial nuclear binding energy,Internal conversion and escaping radiation,Heat lifecycle and waste,commercial and experimental fuel cycles
+N02,nuclear,Radioisotope power and nuclear batteries,Radioactive decay of existing terrestrial materials,Internal conversion and possible escaping particles,Decay heat and safety,niche and established
+N03,nuclear,Controlled thermonuclear fusion,Terrestrial nuclear binding energy,Internal conversion and escaping radiation,Whole-system net energy and fuel cycle,experimental
+N04,nuclear,Natural radioactive decay and natural nuclear processes,Earth nuclear reservoirs,Internal heat plus escaping neutrinos and radiation,Geothermal baseline,observed
+M01,mechanical,Earth rotation and internal gravitational settling,Earth spin and binding energy,Internal conversion unless external work or export,Angular momentum and geological evolution,observed; harvesting limited
+M02,mechanical,Earthquakes pressure and elastic strain harvest,Tectonic and mechanical reservoirs,Internal conversion,Safety and negligible practical recovery,research
+M03,mixed,Triboelectric piezoelectric vibration and kinetic harvesting,Ambient mechanical energy or powered systems,Internal conversion,Trace energy and counterfactual dissipation,commercial and experimental
+M04,mixed,Atmospheric electricity and lightning harvesting,Weather-related charge separation,Internal conversion,Intermittency and safety; no bulk generation assumed,experimental
+M05,mixed,Ambient radiofrequency and magnetic induction harvesting,Existing transmitters or natural fields,Transfer; external only if originating beyond E,Gross harvesting not new energy,commercial and experimental
+M06,mixed,Thermoelectric thermogalvanic pyroelectric and waste heat recovery,Existing temperature gradients,Internal conversion or transfer,Reduces wasted energy; source upstream,commercial and experimental
+M07,solar,Radiative cooling generators and thermoradiative cells,Temperature contrast with sky or space,Internal heat conversion with radiation crossing,Outgoing flux and small capacity,experimental
+M08,mechanical,Regenerative braking and pressure recovery,Prior motion or pressure production,Internal recovery, Reduces primary demand,commercial
+H01,carrier,Electricity and electromagnetic transmission,Upstream primary energy,Transfer and eventual storage or dissipation,Grid losses and upstream mix,commercial
+H02,carrier,Manufactured hydrogen ammonia and synthetic e-fuels,Upstream power or chemical feedstock,Secondary stored chemical energy,Efficiency losses leakage and upstream mix,commercial and demonstration
+H03,carrier,Manufactured metal fuels chemical batteries and fuel cells,Upstream production and chemical differences,Storage and internal conversion,Round-trip losses and lifecycle,commercial and experimental
+H04,storage,Pumped storage and gravity batteries,Upstream lifting or pumping,Internal gravitational storage,Round-trip losses and reservoir impact,commercial
+H05,storage,Flywheels springs compressed air and liquid air,Upstream mechanical or electrical input,Internal mechanical storage,Round-trip and thermal losses,commercial and demonstration
+H06,storage,Heat stores phase change molten salt ice and thermochemical storage,Upstream heat or cooling,Internal thermal or chemical storage,Loss and timing of radiation,commercial and experimental
+H07,storage,Capacitors superconducting magnetic energy storage and inductors,Upstream electrical input,Internal electromagnetic storage,Losses and upstream mix,commercial and niche
+H08,storage,Electrochemical batteries incl flow and solid-state,Upstream chemical/electrical inputs,Internal chemical storage,Efficiency and manufacturing,commercial and experimental
+X01,space,Import lunar asteroid fuel or remotely produced energy,Extraterrestrial reservoirs,External mass or energy inflow if delivered,Transport and boundary choice,proposed
+X02,space,Spacecraft launch return or intentional energy export,Terrestrial or extraterrestrial resources,Net matter radiation or work crossing E,Bound satellites and return flows,established and proposed
+X03,experimental,Antimatter annihilation,Existing or manufactured antimatter,Internal conversion if already within E,Production costs and containment; no practical primary supply,physical process; speculative commercial use
+X04,speculative,Black hole energy extraction and stellar megastructures,External astrophysical reservoirs,External input only if delivered to Earth,Hypothetical engineering scales,speculative technology
+X05,speculative,Dark matter dark energy and vacuum zero-point harvesting,Unestablished extractable reservoir,No established usable net source,Do not model as proven energy input,unproven
+X06,speculative,Perpetual motion or overunity claims,None demonstrated,Not an admissible source absent evidence,Violates established conservation when asserted without input,rejected by model
