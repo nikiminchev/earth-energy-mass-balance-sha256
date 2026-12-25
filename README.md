@@ -1,5 +1,8 @@
 # Earth Energy & Mass Balance (EEMB)
 
+> **The answer in one line:** 1 W/m² of sustained net energy input ≈ 179 tonnes/year of energy-equivalent mass, and IPCC AR6 heat uptake (0.79 W/m²) ≈ 141 t/yr of climate heat-inventory mass equivalent — not a claim that Earth's total mass is increasing. Equations, pilots and honest negative results below.
+
+
 **Research question:** How do natural and human-managed energy sources, conversion, storage and exchanges with space affect Earth's mass–energy balance over time?
 
 **Version:** 0.5.0 — global and spatial models, forecast research and skeptical EAM pilot, 2026-12-21. Not peer-reviewed; not a claim that Earth's total mass is increasing.
@@ -22,7 +25,8 @@ The mass of a charged, closed battery exceeds the same battery in a comparable d
 ## Contents
 
 - [Research protocol and equations](docs/RESEARCH.md)
-- [Spatial and temporal mass–energy changes](docs/SPATIAL.md) — gravity, mass redistribution, rotation and polar motion
+- [Spatial and temporal mass–energy changes](docs/SPATIAL.md) — gravity, mass redistribution, rotation and
+ polar motion
 - [Exploratory EAM pilot and skeptical review](docs/EAM_PILOT.md) — negative result; historic byte vintages unverified
 - [Historical IERS benchmark pilot](docs/IERS_PILOT.md) — real 2025 operational forecasts vs persistence, not EEMB forecast skill
 - [Forecasting Earth dynamics](docs/FORECAST.md) — benchmarks, hindcasts, uncertainty and paired evaluation (no empirical forecast skill established)
@@ -50,7 +54,8 @@ The example scenarios contain explicit assumptions and are not forecasts. SHA-25
 
 ## Git object format and provenance
 
-This is the native SHA-256 Git edition of the project. Its predecessor, [the original SHA-1 Git repository](https://github.com/nikiminchev/earth-energy-mass-balance/tree/f0520681aad8d23958bec427b7bb1962ac3e1d16), remains available with its original commit history and checks. Git hashes cannot be converted in place on GitHub; this edition publishes a new history while preserving the original repository and explicitly recording the source commit. The initial migration preserved the v0.1.0 research model, evidence and scenario data. Subsequent research changes are recorded in the changelog.
+This is the native SHA-256 Git edition of the project. Its predecessor, [the original SHA-1 Git repository](https://github.com/nikiminchev/earth-energy-mass-balance/tree/f0520681aad8d23958bec427b7bb1962ac3e1d16), remains available with its original commit history and checks. Git hashes cannot be converted in place on GitHub; this edition publishes a new history while preserving the original repository and explicitly recording the source commit. The initial migration preserved the v0.1.0 research model, 
+evidence and scenario data. Subsequent research changes are recorded in the changelog.
 
 ```bash
 git rev-parse --show-object-format
