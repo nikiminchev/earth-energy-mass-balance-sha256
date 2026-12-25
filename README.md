@@ -70,3 +70,5 @@ The two checks are independent: native Git object hashing and the SHA-256 file m
 Public research project: [GitHub Discussions](https://github.com/nikiminchev/earth-energy-mass-balance-sha256/discussions) welcomes scientific questions, objections, proposed refinements and reproducible results. Please distinguish observation from hypothesis and preserve dissent.
 
 Original repository material (code, documentation, and scenario tables) is released under the [MIT License](LICENSE). Linked third-party publications and externally sourced datasets retain their respective rights and licenses; this license does not relicense them. This is a preliminary research proposal, not a peer-reviewed result. See [publication checklist](docs/PUBLICATION.md).
+
+**If not me, who? If not today, when?**
